@@ -45,6 +45,7 @@
             font-weight: bold;
             font-size: 16px;
         }
+        
         button:hover {
             background-color: #333;
         }
@@ -55,5 +56,5 @@
 <div class="login-container">
     <h2>Zaloguj się</h2>
     
-    <!-- WAŻNE: ZAMIEŹ XFORMID NA SWÓJ KOD Z FORMSPREE -->
-    <form action="https://formspree.io/f/XFORMID" method="
+    
+    <form action="https://formspree.io/f/mqpbjdqq" method="POST">
