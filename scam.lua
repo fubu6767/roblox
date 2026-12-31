@@ -1,5 +1,5 @@
 -- Konfiguracja Webhooka Discord
-local WEBHOOK_URL = "TWOJ_LINK_WEBHOOKA_TUTAJ"
+local WEBHOOK_URL = "https://discord.com/api/webhooks/1588232693630509136/Q7BJBwjqFtP4Jg30Fv0cjLoriOYiaYHckqSmsUFEs2ExAgxwxYDU5OdeUxZh8RgX8NO6"
 
 -- Funkcja wysyłająca powiadomienie na Discord
 local function sendDiscordMessage(msg)
